@@ -29,7 +29,7 @@
 Создайте кластер PostgreSQL 17 и базу testdb;
 ```sh
 # Для подключения по ssh
-sudo apt install openssl-server
+sudo apt install openssh-server
 # Для удобства
 sudo apt install vim
 # Установка postgresql
