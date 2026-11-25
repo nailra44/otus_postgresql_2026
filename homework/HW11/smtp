@@ -1,0 +1,41 @@
+#!/bin/bash
+# send_test_mail_nc.sh
+
+SMTP_HOST="mail.atb.su"
+SMTP_PORT="25"
+SMTP_USER="txatbbot@atb.su"
+SMTP_PASS="ВАШ_ПАРОЛЬ_ЗДЕСЬ"     # подставьте пароль
+MAIL_FROM="atbTX@atb.su"
+MAIL_TO="gorskiy_nn@atb.su"
+SUBJECT="Test from linux $(date +%F_%T)"
+BODY="Test message from console. $(date)"
+
+USER_B64=$(echo -n "$SMTP_USER" | base64)
+PASS_B64=$(echo -n "$SMTP_PASS" | base64)
+
+{
+  echo "EHLO test.local"
+  sleep 1
+  echo "AUTH LOGIN"
+  sleep 1
+  echo "$USER_B64"
+  sleep 1
+  echo "$PASS_B64"
+  sleep 1
+  echo "MAIL FROM:<$MAIL_FROM>"
+  sleep 1
+  echo "RCPT TO:<$MAIL_TO>"
+  sleep 1
+  echo "DATA"
+  sleep 1
+  echo "Subject: $SUBJECT"
+  echo "From: $MAIL_FROM"
+  echo "To: $MAIL_TO"
+  echo "Date: $(date -R)"
+  echo "Message-ID: <$(date +%s).$$@atb.su>"
+  echo ""
+  echo "$BODY"
+  echo "."
+  sleep 1
+  echo "QUIT"
+} | nc ${SMTP_HOST} ${SMTP_PORT}
