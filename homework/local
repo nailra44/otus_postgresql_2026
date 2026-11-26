@@ -1,1 +1,911 @@
 
+<?xml version="1.0" encoding="UTF-8"?>
+<LibUserFuncGroup xmlns="http://schemas.radixware.org/userfunc-impexp.xsd" xmlns:com="http://schemas.radixware.org/common.xsd" xmlns:xsc="http://schemas.radixware.org/xscml.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:com1="http://schemas.radixware.org/commondef.xsd">
+  <Function Id="lufMC7MVWF2IJHMZH6M5TTIDNI3XE" Name="initOutMessage" LibName="ATBRU.Utils" Profile="PersoComm::OutMessage initOutMessage(Str address, Str EntityIdStr, Str sourcePidStr, Int channelId, Radix::PersoComm::ChannelKind channelKind, Str body, Str subject, Int tranId, Int batchId)">
+    <UserFunc ClassGUID="aclO6J5TMLZSRD3NJRWZUT7F3EL5Y" ProfileVersion="0" OwnerPid="lufMC7MVWF2IJHMZH6M5TTIDNI3XE" OwnerEntityId="tblW7BRVVQLHBE2FCNK7ZBRMAUJGM" OwnerClassId="aecW7BRVVQLHBE2FCNK7ZBRMAUJGM" OwnerPropId="pruSVH5HTN7GNAR7MTQFFWAZRZ2YI" CreatorTxUser="psidelnikov" CreatedAt="2026-08-04T15:26:52.000" SourceDBURL="jdbc:oracle:thin:@10.7.3.220:1521/prjdev" OwnerExtGuid="lufMC7MVWF2IJHMZH6M5TTIDNI3XE" Profile="PersoComm::OutMessage initOutMessage(Str address, Str EntityIdStr, Str sourcePidStr, Int channelId, Radix::PersoComm::ChannelKind channelKind, Str body, Str subject, Int tranId, Int batchId)">
+      <com:JavaSrc xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd">
+        <Item>
+          <Java>final </Java>
+        </Item>
+        <Item>
+          <TypeDeclaration TypeId="411" Path="aecGBOAYN4PUTOBDANVABIFNQAABA">
+            <Presentation>PersoComm::OutMessage</Presentation>
+          </TypeDeclaration>
+        </Item>
+        <Item>
+          <Java> outMessage = new </Java>
+        </Item>
+        <Item>
+          <TypeDeclaration TypeId="411" Path="aecGBOAYN4PUTOBDANVABIFNQAABA">
+            <Presentation>PersoComm::OutMessage</Presentation>
+          </TypeDeclaration>
+        </Item>
+        <Item>
+          <Java>();
+try {
+    outMessage.</Java>
+        </Item>
+        <Item>
+          <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA colM2TKV4MPUTOBDANVABIFNQAABA" Invoke="true">
+            <Presentation>dueTime</Presentation>
+          </IdReference>
+        </Item>
+        <Item>
+          <Java> = </Java>
+        </Item>
+        <Item>
+          <TypeDeclaration TypeId="411" Path="pdcArte______________________">
+            <Presentation>Radix::Arte::Arte</Presentation>
+          </TypeDeclaration>
+        </Item>
+        <Item>
+          <Java>.</Java>
+        </Item>
+        <Item>
+          <IdReference Path="pdcArte______________________ mthH5UTIPGXTPNRDISQABIFNQAABA" Invoke="true">
+            <Presentation>getCurrentTime</Presentation>
+          </IdReference>
+        </Item>
+        <Item>
+          <Java>();
+    outMessage.</Java>
+        </Item>
+        <Item>
+          <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA colPRIH4IEQUTOBDANVABIFNQAABA" Invoke="true">
+            <Presentation>address</Presentation>
+          </IdReference>
+        </Item>
+        <Item>
+          <Java> = address;
+    outMessage.</Java>
+        </Item>
+        <Item>
+          <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA colGBH2JEACTVBTTOIGPJHGZIUROM" Invoke="true">
+            <Presentation>histMode</Presentation>
+          </IdReference>
+        </Item>
+        <Item>
+          <Java> = </Java>
+        </Item>
+        <Item>
+          <IdReference Path="acsVQOKSQR4RVAMPBGDQRMO7W7JBQ aciMGBEJTYZVPORDJHCAANE2UAFXA" Invoke="true">
+            <Presentation>Radix::PersoComm::HistMode:Audit</Presentation>
+          </IdReference>
+        </Item>
+        <Item>
+          <Java>;
+    outMessage.</Java>
+        </Item>
+        <Item>
+          <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA col6STBOLMQUTOBDANVABIFNQAABA" Invoke="true">
+            <Presentation>sourceEntityGuid</Presentation>
+          </IdReference>
+        </Item>
+        <Item>
+          <Java> = EntityIdStr;
+    outMessage.</Java>
+        </Item>
+        <Item>
+          <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA colQQY3SX4QUTOBDANVABIFNQAABA" Invoke="true">
+            <Presentation>channelId</Presentation>
+          </IdReference>
+        </Item>
+        <Item>
+          <Java> = channelId;
+
+    outMessage.</Java>
+        </Item>
+        <Item>
+          <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA colPDVAS7UQUTOBDANVABIFNQAABA" Invoke="true">
+            <Presentation>sourcePid</Presentation>
+          </IdReference>
+        </Item>
+        <Item>
+          <Java> = sourcePidStr;
+    outMessage.</Java>
+        </Item>
+        <Item>
+          <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA col4RHX4A4QUTOBDANVABIFNQAABA" Invoke="true">
+            <Presentation>channelKind</Presentation>
+          </IdReference>
+        </Item>
+        <Item>
+          <Java> = </Java>
+        </Item>
+        <Item>
+          <IdReference Path="acsZ5EEISSCVXOBDCLUAALOMT5GDM aciL2BEJTYZVPORDJHCAANE2UAFXA" Invoke="true">
+            <Presentation>Radix::PersoComm::ChannelKind:Email</Presentation>
+          </IdReference>
+        </Item>
+        <Item>
+          <Java>;
+    outMessage.</Java>
+        </Item>
+        <Item>
+          <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA colDUU5BZMPUTOBDANVABIFNQAABA" Invoke="true">
+            <Presentation>body</Presentation>
+          </IdReference>
+        </Item>
+        <Item>
+          <Java> = body;
+    outMessage.</Java>
+        </Item>
+        <Item>
+          <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA col5CKW454PUTOBDANVABIFNQAABA" Invoke="true">
+            <Presentation>subject</Presentation>
+          </IdReference>
+        </Item>
+        <Item>
+          <Java> = subject;
+    outMessage.</Java>
+        </Item>
+        <Item>
+          <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA colNV6XWSU5M5CEXBJJ43MLCYJ4B4" Invoke="true">
+            <Presentation>tranId</Presentation>
+          </IdReference>
+        </Item>
+        <Item>
+          <Java> = tranId;
+    outMessage.</Java>
+        </Item>
+        <Item>
+          <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA col6GLADKC3AVAYTNNGZY4ICU2TAM" Invoke="true">
+            <Presentation>batchId</Presentation>
+          </IdReference>
+        </Item>
+        <Item>
+          <Java> = batchId;
+    outMessage.</Java>
+        </Item>
+        <Item>
+          <IdReference Path="pdcEntity____________________ mthMUQ4NQFMSTNRDDXBABIFNQAAAE" Invoke="true">
+            <Presentation>init</Presentation>
+          </IdReference>
+        </Item>
+        <Item>
+          <Java>();
+    outMessage.</Java>
+        </Item>
+        <Item>
+          <IdReference Path="pdcEntity____________________ mth7X446DFQSTNRDDXBABIFNQAAAE" Invoke="true">
+            <Presentation>create</Presentation>
+          </IdReference>
+        </Item>
+        <Item>
+          <Java>();
+} catch (</Java>
+        </Item>
+        <Item>
+          <TypeDeclaration TypeId="411" Path="axcVN3PK4FIINBOLIFTWXCBTA6UHI">
+            <Presentation>Radix::Exceptions::Exception</Presentation>
+          </TypeDeclaration>
+        </Item>
+        <Item>
+          <Java> ex) {
+    outMessage.</Java>
+        </Item>
+        <Item>
+          <IdReference Path="pdcEntity____________________ mthBYOD4SHFVRFN5NST6R46OR4B7M" Invoke="true">
+            <Presentation>discard</Presentation>
+          </IdReference>
+        </Item>
+        <Item>
+          <Java>();
+    throw new </Java>
+        </Item>
+        <Item>
+          <IdReference Path="axcTNXCEKEORVFRFDUEZO3MB5REHQ mthZMCVM47GJJDGBORSJDKFXASDVU" Invoke="true">
+            <Presentation>AppError</Presentation>
+          </IdReference>
+        </Item>
+        <Item>
+          <Java>("Error when trying to create out message.... Message: " + ex.</Java>
+        </Item>
+        <Item>
+          <IdReference Path="axc6XYNZ22YSZEKDKWH2SWRGBTC6I mthAIARN4PFVBD6HJZSJNZIXYNYAY" Invoke="true">
+            <Presentation>getMessage</Presentation>
+          </IdReference>
+        </Item>
+        <Item>
+          <Java>());
+}
+return outMessage;</Java>
+        </Item>
+      </com:JavaSrc>
+      <com:MethodId>mthDN3QRBP5SJE6VFPW4FOZQUYAWU</com:MethodId>
+      <com:MethodProfile MethodName="initOutMessage">
+        <xsc:Parameters>
+          <xsc:Parameter Name="address" Id="mprU7XY2JNZAVCTHC4Z6QCDDOLIXA" Variable="false">
+            <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="21"/>
+            <xsc:Description xsi:nil="true"/>
+          </xsc:Parameter>
+          <xsc:Parameter Name="EntityIdStr" Id="mprJBE25NHHI5GY7GTGLHINS2WRQE" Variable="false">
+            <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="21"/>
+            <xsc:Description xsi:nil="true"/>
+          </xsc:Parameter>
+          <xsc:Parameter Name="sourcePidStr" Id="mprFL6N5IHSKRDYJMAC4I5NOLZKMU" Variable="false">
+            <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="21"/>
+            <xsc:Description xsi:nil="true"/>
+          </xsc:Parameter>
+          <xsc:Parameter Name="channelId" Id="mpr272JURCNWJHNPH6627DODPMNOY" Variable="false">
+            <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="2"/>
+            <xsc:Description xsi:nil="true"/>
+          </xsc:Parameter>
+          <xsc:Parameter Name="channelKind" Id="mprIO73FI46GRCV5EITZDJEONFGYQ" Variable="false">
+            <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="21" Path="acsZ5EEISSCVXOBDCLUAALOMT5GDM"/>
+            <xsc:Description xsi:nil="true"/>
+          </xsc:Parameter>
+          <xsc:Parameter Name="body" Id="mprECYW7UK66ZAHLNH6XVAZ2V7OJI" Variable="false">
+            <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="21"/>
+            <xsc:Description xsi:nil="true"/>
+          </xsc:Parameter>
+          <xsc:Parameter Name="subject" Id="mprFDPG5YGTEFFHJE2RH752H3C6GQ" Variable="false">
+            <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="21"/>
+            <xsc:Description xsi:nil="true"/>
+          </xsc:Parameter>
+          <xsc:Parameter Name="tranId" Id="mprTA3AMJMNYFFEDGHAMTKJBWJUGQ" Variable="false">
+            <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="2"/>
+            <xsc:Description xsi:nil="true"/>
+          </xsc:Parameter>
+          <xsc:Parameter Name="batchId" Id="mprWDUWHARUVFBHVCXQFNODX4UCEQ" Variable="false">
+            <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="2"/>
+            <xsc:Description xsi:nil="true"/>
+          </xsc:Parameter>
+        </xsc:Parameters>
+        <xsc:ReturnType Dimension="0" TypeId="411" IsArgumentType="false" Path="aecGBOAYN4PUTOBDANVABIFNQAABA">
+          <xsc:Description xsi:nil="true"/>
+        </xsc:ReturnType>
+        <xsc:ThrownExceptions/>
+      </com:MethodProfile>
+      <com:ChangeLog>
+        <com1:ChangeLogItem Date="2026-08-04T15:26:52.000" AppVer="org.radixware=2.1.63.10.20,com.tranzaxis=3.2.50.10.20" Author="psidelnikov" Kind="IMPORT" KindCompatibility="CREATE">
+          <com1:Description>Function '112981) ' created by user 'psidelnikov' (OS user 'null') on system '1) THIS' (top layer 'com.tranzaxis')</com1:Description>
+          <com1:RefDoc>&lt;converted></com1:RefDoc>
+        </com1:ChangeLogItem>
+        <com1:ChangeLogItem Date="2026-08-04T15:27:13.000" AppVer="org.radixware=2.1.63.10.20,com.tranzaxis=3.2.50.10.20" Author="psidelnikov" Kind="IMPORT" KindCompatibility="MODIFY">
+          <com1:Description>Source code modification</com1:Description>
+        </com1:ChangeLogItem>
+        <com1:ChangeLogItem Date="2026-08-04T15:34:22.000" AppVer="org.radixware=2.1.63.10.20,com.tranzaxis=3.2.50.10.20" Author="psidelnikov" Kind="IMPORT" KindCompatibility="MODIFY">
+          <com1:Description>Source code modification</com1:Description>
+        </com1:ChangeLogItem>
+        <com1:ChangeLogItem Date="2026-08-04T16:29:08.000" AppVer="org.radixware=2.1.63.10.20,com.tranzaxis=3.2.50.10.20" Author="psidelnikov" Kind="IMPORT" KindCompatibility="MODIFY">
+          <com1:Description>Source code modification</com1:Description>
+        </com1:ChangeLogItem>
+        <com1:ChangeLogItem Date="2026-08-04T16:29:09.000" AppVer="org.radixware=2.1.63.10.20,com.tranzaxis=3.2.50.10.20" Author="psidelnikov" Kind="IMPORT" KindCompatibility="MODIFY">
+          <com1:Description>Source code modification</com1:Description>
+        </com1:ChangeLogItem>
+        <com1:ChangeLogItem Date="2026-08-05T12:12:37.000" AppVer="org.radixware=2.1.63.10.20,com.tranzaxis=3.2.50.10.20" Author="psidelnikov" Kind="IMPORT" KindCompatibility="MODIFY">
+          <com1:Description>Source code modification</com1:Description>
+        </com1:ChangeLogItem>
+        <com1:ChangeLogItem Date="2026-08-05T12:12:40.000" AppVer="org.radixware=2.1.63.10.20,com.tranzaxis=3.2.50.10.20" Author="psidelnikov" Kind="IMPORT" KindCompatibility="MODIFY">
+          <com1:Description>Source code modification</com1:Description>
+        </com1:ChangeLogItem>
+        <com1:ChangeLogItem Date="2026-08-05T12:13:01.000" AppVer="org.radixware=2.1.63.10.20,com.tranzaxis=3.2.50.10.20" Author="psidelnikov" Kind="IMPORT" KindCompatibility="MODIFY">
+          <com1:Description>Source code modification</com1:Description>
+        </com1:ChangeLogItem>
+        <com1:ChangeLogItem Date="2026-08-05T12:15:25.000" AppVer="org.radixware=2.1.63.10.20,com.tranzaxis=3.2.50.10.20" Author="psidelnikov" Kind="IMPORT" KindCompatibility="MODIFY">
+          <com1:Description>Source code modification</com1:Description>
+        </com1:ChangeLogItem>
+        <com1:ChangeLogItem Date="2026-08-05T12:15:25.000" AppVer="org.radixware=2.1.63.10.20,com.tranzaxis=3.2.50.10.20" Author="psidelnikov" Kind="IMPORT" KindCompatibility="MODIFY">
+          <com1:Description>Source code modification</com1:Description>
+        </com1:ChangeLogItem>
+        <com1:ChangeLogItem Date="2026-08-05T12:15:58.000" AppVer="org.radixware=2.1.63.10.20,com.tranzaxis=3.2.50.10.20" Author="psidelnikov" Kind="IMPORT" KindCompatibility="MODIFY">
+          <com1:Description>Source code modification</com1:Description>
+        </com1:ChangeLogItem>
+        <com1:ChangeLogItem Date="2026-08-05T12:16:03.000" AppVer="org.radixware=2.1.63.10.20,com.tranzaxis=3.2.50.10.20" Author="psidelnikov" Kind="IMPORT" KindCompatibility="MODIFY">
+          <com1:Description>Source code modification</com1:Description>
+        </com1:ChangeLogItem>
+        <com1:ChangeLogItem Date="2026-08-05T12:16:13.000" AppVer="org.radixware=2.1.63.10.20,com.tranzaxis=3.2.50.10.20" Author="psidelnikov" Kind="IMPORT" KindCompatibility="MODIFY">
+          <com1:Description>Source code modification</com1:Description>
+        </com1:ChangeLogItem>
+        <com1:ChangeLogItem Date="2026-08-05T12:16:14.000" AppVer="org.radixware=2.1.63.10.20,com.tranzaxis=3.2.50.10.20" Author="psidelnikov" Kind="IMPORT" KindCompatibility="MODIFY">
+          <com1:Description>Source code modification</com1:Description>
+        </com1:ChangeLogItem>
+        <com1:ChangeLogItem Date="2026-08-05T13:18:48.000" AppVer="org.radixware=2.1.63.10.20,com.tranzaxis=3.2.50.10.20" Author="psidelnikov" Kind="IMPORT" KindCompatibility="MODIFY">
+          <com1:Description>Source code modification</com1:Description>
+        </com1:ChangeLogItem>
+        <com1:ChangeLogItem Date="2026-08-05T13:18:48.000" AppVer="org.radixware=2.1.63.10.20,com.tranzaxis=3.2.50.10.20" Author="psidelnikov" Kind="IMPORT" KindCompatibility="MODIFY">
+          <com1:Description>Source code modification</com1:Description>
+        </com1:ChangeLogItem>
+        <com1:ChangeLogItem Date="2026-08-05T13:23:07.000" AppVer="org.radixware=2.1.63.10.20,com.tranzaxis=3.2.50.10.20" Author="psidelnikov" Kind="IMPORT" KindCompatibility="MODIFY">
+          <com1:Description>Source code modification</com1:Description>
+        </com1:ChangeLogItem>
+        <com1:ChangeLogItem Date="2026-08-05T14:06:55.000" AppVer="org.radixware=2.1.63.10.20,com.tranzaxis=3.2.50.10.20" Author="psidelnikov" Kind="IMPORT" KindCompatibility="MODIFY">
+          <com1:Description>Source code modification</com1:Description>
+        </com1:ChangeLogItem>
+        <com1:ChangeLogItem Date="2026-08-05T14:26:52.000" AppVer="org.radixware=2.1.63.10.20,com.tranzaxis=3.2.50.10.20" Author="psidelnikov" Kind="IMPORT" KindCompatibility="MODIFY">
+          <com1:Description>Source code modification</com1:Description>
+        </com1:ChangeLogItem>
+        <com1:ChangeLogItem RevisionNumber="1" Date="2026-08-05T17:32:18.000" AppVer="org.radixware=2.1.63.10.20,com.tranzaxis=3.2.50.10.20" Author="psidelnikov" Kind="MODIFY" ChangeType="~">
+          <com1:Description>Development</com1:Description>
+          <com1:RefDoc>PRJDEV-19756</com1:RefDoc>
+          <com1:ObjectXml ClassGUID="aclO6J5TMLZSRD3NJRWZUT7F3EL5Y" ProfileVersion="0" OwnerPid="lufMC7MVWF2IJHMZH6M5TTIDNI3XE" OwnerEntityId="tblW7BRVVQLHBE2FCNK7ZBRMAUJGM" OwnerClassId="aecW7BRVVQLHBE2FCNK7ZBRMAUJGM" OwnerPropId="pruSVH5HTN7GNAR7MTQFFWAZRZ2YI" CreatorTxUser="psidelnikov" CreatedAt="2026-08-04T15:26:52.000" SourceDBURL="jdbc:oracle:thin:@10.7.3.220:1521/prjdev" OwnerExtGuid="lufMC7MVWF2IJHMZH6M5TTIDNI3XE" Profile="PersoComm::OutMessage initOutMessage(Str address, Str EntityIdStr, Str sourcePidStr, Int channelId, Radix::PersoComm::ChannelKind channelKind, Str body, Str subject, Int tranId, Int batchId)">
+  <com:JavaSrc xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd">
+    <Item>
+      <Java>final </Java>
+    </Item>
+    <Item>
+      <TypeDeclaration TypeId="411" Path="aecGBOAYN4PUTOBDANVABIFNQAABA">
+        <Presentation>PersoComm::OutMessage</Presentation>
+      </TypeDeclaration>
+    </Item>
+    <Item>
+      <Java> outMessage = new </Java>
+    </Item>
+    <Item>
+      <TypeDeclaration TypeId="411" Path="aecGBOAYN4PUTOBDANVABIFNQAABA">
+        <Presentation>PersoComm::OutMessage</Presentation>
+      </TypeDeclaration>
+    </Item>
+    <Item>
+      <Java>();
+try {
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA colM2TKV4MPUTOBDANVABIFNQAABA" Invoke="true">
+        <Presentation>dueTime</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java> = </Java>
+    </Item>
+    <Item>
+      <TypeDeclaration TypeId="411" Path="pdcArte______________________">
+        <Presentation>Radix::Arte::Arte</Presentation>
+      </TypeDeclaration>
+    </Item>
+    <Item>
+      <Java>.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="pdcArte______________________ mthH5UTIPGXTPNRDISQABIFNQAABA" Invoke="true">
+        <Presentation>getCurrentTime</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java>();
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA colPRIH4IEQUTOBDANVABIFNQAABA" Invoke="true">
+        <Presentation>address</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java> = address;
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA colGBH2JEACTVBTTOIGPJHGZIUROM" Invoke="true">
+        <Presentation>histMode</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java> = </Java>
+    </Item>
+    <Item>
+      <IdReference Path="acsVQOKSQR4RVAMPBGDQRMO7W7JBQ aciMGBEJTYZVPORDJHCAANE2UAFXA" Invoke="true">
+        <Presentation>Radix::PersoComm::HistMode:Audit</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java>;
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA col6STBOLMQUTOBDANVABIFNQAABA" Invoke="true">
+        <Presentation>sourceEntityGuid</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java> = EntityIdStr;
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA colQQY3SX4QUTOBDANVABIFNQAABA" Invoke="true">
+        <Presentation>channelId</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java> = channelId;
+
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA colPDVAS7UQUTOBDANVABIFNQAABA" Invoke="true">
+        <Presentation>sourcePid</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java> = sourcePidStr;
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA col4RHX4A4QUTOBDANVABIFNQAABA" Invoke="true">
+        <Presentation>channelKind</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java> = </Java>
+    </Item>
+    <Item>
+      <IdReference Path="acsZ5EEISSCVXOBDCLUAALOMT5GDM aciL2BEJTYZVPORDJHCAANE2UAFXA" Invoke="true">
+        <Presentation>Radix::PersoComm::ChannelKind:Email</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java>;
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA colDUU5BZMPUTOBDANVABIFNQAABA" Invoke="true">
+        <Presentation>body</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java> = body;
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA col5CKW454PUTOBDANVABIFNQAABA" Invoke="true">
+        <Presentation>subject</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java> = subject;
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA colNV6XWSU5M5CEXBJJ43MLCYJ4B4" Invoke="true">
+        <Presentation>tranId</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java> = tranId;
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA col6GLADKC3AVAYTNNGZY4ICU2TAM" Invoke="true">
+        <Presentation>batchId</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java> = batchId;
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="pdcEntity____________________ mthMUQ4NQFMSTNRDDXBABIFNQAAAE" Invoke="true">
+        <Presentation>init</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java>();
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="pdcEntity____________________ mth7X446DFQSTNRDDXBABIFNQAAAE" Invoke="true">
+        <Presentation>create</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java>();
+} catch (</Java>
+    </Item>
+    <Item>
+      <TypeDeclaration TypeId="411" Path="axcVN3PK4FIINBOLIFTWXCBTA6UHI">
+        <Presentation>Radix::Exceptions::Exception</Presentation>
+      </TypeDeclaration>
+    </Item>
+    <Item>
+      <Java> ex) {
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="pdcEntity____________________ mthBYOD4SHFVRFN5NST6R46OR4B7M" Invoke="true">
+        <Presentation>discard</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java>();
+    throw new </Java>
+    </Item>
+    <Item>
+      <IdReference Path="axcTNXCEKEORVFRFDUEZO3MB5REHQ mthZMCVM47GJJDGBORSJDKFXASDVU" Invoke="true">
+        <Presentation>AppError</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java>("Error when trying to create out message...");
+}
+return outMessage;</Java>
+    </Item>
+  </com:JavaSrc>
+  <com:MethodId>mthDN3QRBP5SJE6VFPW4FOZQUYAWU</com:MethodId>
+  <com:MethodProfile MethodName="initOutMessage">
+    <xsc:Parameters>
+      <xsc:Parameter Name="address" Id="mprU7XY2JNZAVCTHC4Z6QCDDOLIXA" Variable="false">
+        <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="21"/>
+        <xsc:Description xsi:nil="true"/>
+      </xsc:Parameter>
+      <xsc:Parameter Name="EntityIdStr" Id="mprJBE25NHHI5GY7GTGLHINS2WRQE" Variable="false">
+        <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="21"/>
+        <xsc:Description xsi:nil="true"/>
+      </xsc:Parameter>
+      <xsc:Parameter Name="sourcePidStr" Id="mprFL6N5IHSKRDYJMAC4I5NOLZKMU" Variable="false">
+        <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="21"/>
+        <xsc:Description xsi:nil="true"/>
+      </xsc:Parameter>
+      <xsc:Parameter Name="channelId" Id="mpr272JURCNWJHNPH6627DODPMNOY" Variable="false">
+        <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="2"/>
+        <xsc:Description xsi:nil="true"/>
+      </xsc:Parameter>
+      <xsc:Parameter Name="channelKind" Id="mprIO73FI46GRCV5EITZDJEONFGYQ" Variable="false">
+        <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="21" Path="acsZ5EEISSCVXOBDCLUAALOMT5GDM"/>
+        <xsc:Description xsi:nil="true"/>
+      </xsc:Parameter>
+      <xsc:Parameter Name="body" Id="mprECYW7UK66ZAHLNH6XVAZ2V7OJI" Variable="false">
+        <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="21"/>
+        <xsc:Description xsi:nil="true"/>
+      </xsc:Parameter>
+      <xsc:Parameter Name="subject" Id="mprFDPG5YGTEFFHJE2RH752H3C6GQ" Variable="false">
+        <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="21"/>
+        <xsc:Description xsi:nil="true"/>
+      </xsc:Parameter>
+      <xsc:Parameter Name="tranId" Id="mprTA3AMJMNYFFEDGHAMTKJBWJUGQ" Variable="false">
+        <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="2"/>
+        <xsc:Description xsi:nil="true"/>
+      </xsc:Parameter>
+      <xsc:Parameter Name="batchId" Id="mprWDUWHARUVFBHVCXQFNODX4UCEQ" Variable="false">
+        <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="2"/>
+        <xsc:Description xsi:nil="true"/>
+      </xsc:Parameter>
+    </xsc:Parameters>
+    <xsc:ReturnType Dimension="0" TypeId="411" IsArgumentType="false" Path="aecGBOAYN4PUTOBDANVABIFNQAABA">
+      <xsc:Description xsi:nil="true"/>
+    </xsc:ReturnType>
+    <xsc:ThrownExceptions/>
+  </com:MethodProfile>
+</com1:ObjectXml>
+          <com1:ObjectPreview>
+/*Tx::User Definitions::-User Func*/
+
+package com.tranzaxis.ads.User Definitions.server;
+@org.radixware.kernel.common.lang.MetaInfo(name="Tx::User Definitions::")
+public final class UDF_METHOD_ID{
+
+	@SuppressWarnings("unused")
+	@org.radixware.kernel.common.lang.ThreadSafe
+	private static org.radixware.kernel.server.types.Entity ____________________$ufOwwer$;
+	@org.radixware.kernel.common.lang.ReflectiveCallable
+	public static org.radixware.ads.PersoComm.server.OutMessage initOutMessage (Str address, Str EntityIdStr, Str sourcePidStr, Int channelId, org.radixware.ads.PersoComm.common.ChannelKind channelKind, Str body, Str subject, Int tranId, Int batchId) {
+		final PersoComm::OutMessage outMessage = new PersoComm::OutMessage();
+		try {
+		    outMessage.dueTime = Radix::Arte::Arte.getCurrentTime();
+		    outMessage.address = address;
+		    outMessage.histMode = Radix::PersoComm::HistMode:Audit;
+		    outMessage.sourceEntityGuid = EntityIdStr;
+		    outMessage.channelId = channelId;
+
+		    outMessage.sourcePid = sourcePidStr;
+		    outMessage.channelKind = Radix::PersoComm::ChannelKind:Email;
+		    outMessage.body = body;
+		    outMessage.subject = subject;
+		    outMessage.tranId = tranId;
+		    outMessage.batchId = batchId;
+		    outMessage.init();
+		    outMessage.create();
+		} catch (Radix::Exceptions::Exception ex) {
+		    outMessage.discard();
+		    throw new AppError("Error when trying to create out message...");
+		}
+		return outMessage;
+	}
+
+}
+</com1:ObjectPreview>
+        </com1:ChangeLogItem>
+        <com1:ChangeLogItem Date="2026-11-25T18:01:36.000" AppVer="org.radixware=2.1.68.10.4,com.tranzaxis=4.1.7.10.2" Author="psidelnikov" Kind="IMPORT" KindCompatibility="MODIFY">
+          <com1:Description>Source code modification</com1:Description>
+        </com1:ChangeLogItem>
+        <com1:ChangeLogItem RevisionNumber="2" Date="2026-11-25T18:01:39.000" AppVer="org.radixware=2.1.68.10.4,com.tranzaxis=4.1.7.10.2" Author="psidelnikov" Kind="MODIFY" ChangeType=".ii">
+          <com1:Description>add err message for trace</com1:Description>
+          <com1:RefDoc>PRJDEV-21164</com1:RefDoc>
+          <com1:ObjectXml ClassGUID="aclO6J5TMLZSRD3NJRWZUT7F3EL5Y" ProfileVersion="0" OwnerPid="lufMC7MVWF2IJHMZH6M5TTIDNI3XE" OwnerEntityId="tblW7BRVVQLHBE2FCNK7ZBRMAUJGM" OwnerClassId="aecW7BRVVQLHBE2FCNK7ZBRMAUJGM" OwnerPropId="pruSVH5HTN7GNAR7MTQFFWAZRZ2YI" CreatorTxUser="psidelnikov" CreatedAt="2026-08-04T15:26:52.000" SourceDBURL="jdbc:oracle:thin:@10.7.3.220:1521/prjdev" OwnerExtGuid="lufMC7MVWF2IJHMZH6M5TTIDNI3XE" Profile="PersoComm::OutMessage initOutMessage(Str address, Str EntityIdStr, Str sourcePidStr, Int channelId, Radix::PersoComm::ChannelKind channelKind, Str body, Str subject, Int tranId, Int batchId)">
+  <com:JavaSrc xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd">
+    <Item>
+      <Java>final </Java>
+    </Item>
+    <Item>
+      <TypeDeclaration TypeId="411" Path="aecGBOAYN4PUTOBDANVABIFNQAABA">
+        <Presentation>PersoComm::OutMessage</Presentation>
+      </TypeDeclaration>
+    </Item>
+    <Item>
+      <Java> outMessage = new </Java>
+    </Item>
+    <Item>
+      <TypeDeclaration TypeId="411" Path="aecGBOAYN4PUTOBDANVABIFNQAABA">
+        <Presentation>PersoComm::OutMessage</Presentation>
+      </TypeDeclaration>
+    </Item>
+    <Item>
+      <Java>();
+try {
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA colM2TKV4MPUTOBDANVABIFNQAABA" Invoke="true">
+        <Presentation>dueTime</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java> = </Java>
+    </Item>
+    <Item>
+      <TypeDeclaration TypeId="411" Path="pdcArte______________________">
+        <Presentation>Radix::Arte::Arte</Presentation>
+      </TypeDeclaration>
+    </Item>
+    <Item>
+      <Java>.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="pdcArte______________________ mthH5UTIPGXTPNRDISQABIFNQAABA" Invoke="true">
+        <Presentation>getCurrentTime</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java>();
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA colPRIH4IEQUTOBDANVABIFNQAABA" Invoke="true">
+        <Presentation>address</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java> = address;
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA colGBH2JEACTVBTTOIGPJHGZIUROM" Invoke="true">
+        <Presentation>histMode</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java> = </Java>
+    </Item>
+    <Item>
+      <IdReference Path="acsVQOKSQR4RVAMPBGDQRMO7W7JBQ aciMGBEJTYZVPORDJHCAANE2UAFXA" Invoke="true">
+        <Presentation>Radix::PersoComm::HistMode:Audit</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java>;
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA col6STBOLMQUTOBDANVABIFNQAABA" Invoke="true">
+        <Presentation>sourceEntityGuid</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java> = EntityIdStr;
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA colQQY3SX4QUTOBDANVABIFNQAABA" Invoke="true">
+        <Presentation>channelId</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java> = channelId;
+
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA colPDVAS7UQUTOBDANVABIFNQAABA" Invoke="true">
+        <Presentation>sourcePid</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java> = sourcePidStr;
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA col4RHX4A4QUTOBDANVABIFNQAABA" Invoke="true">
+        <Presentation>channelKind</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java> = </Java>
+    </Item>
+    <Item>
+      <IdReference Path="acsZ5EEISSCVXOBDCLUAALOMT5GDM aciL2BEJTYZVPORDJHCAANE2UAFXA" Invoke="true">
+        <Presentation>Radix::PersoComm::ChannelKind:Email</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java>;
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA colDUU5BZMPUTOBDANVABIFNQAABA" Invoke="true">
+        <Presentation>body</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java> = body;
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA col5CKW454PUTOBDANVABIFNQAABA" Invoke="true">
+        <Presentation>subject</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java> = subject;
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA colNV6XWSU5M5CEXBJJ43MLCYJ4B4" Invoke="true">
+        <Presentation>tranId</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java> = tranId;
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="aecGBOAYN4PUTOBDANVABIFNQAABA col6GLADKC3AVAYTNNGZY4ICU2TAM" Invoke="true">
+        <Presentation>batchId</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java> = batchId;
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="pdcEntity____________________ mthMUQ4NQFMSTNRDDXBABIFNQAAAE" Invoke="true">
+        <Presentation>init</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java>();
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="pdcEntity____________________ mth7X446DFQSTNRDDXBABIFNQAAAE" Invoke="true">
+        <Presentation>create</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java>();
+} catch (</Java>
+    </Item>
+    <Item>
+      <TypeDeclaration TypeId="411" Path="axcVN3PK4FIINBOLIFTWXCBTA6UHI">
+        <Presentation>Radix::Exceptions::Exception</Presentation>
+      </TypeDeclaration>
+    </Item>
+    <Item>
+      <Java> ex) {
+    outMessage.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="pdcEntity____________________ mthBYOD4SHFVRFN5NST6R46OR4B7M" Invoke="true">
+        <Presentation>discard</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java>();
+    throw new </Java>
+    </Item>
+    <Item>
+      <IdReference Path="axcTNXCEKEORVFRFDUEZO3MB5REHQ mthZMCVM47GJJDGBORSJDKFXASDVU" Invoke="true">
+        <Presentation>AppError</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java>("Error when trying to create out message.... Message: " + ex.</Java>
+    </Item>
+    <Item>
+      <IdReference Path="axc6XYNZ22YSZEKDKWH2SWRGBTC6I mthAIARN4PFVBD6HJZSJNZIXYNYAY" Invoke="true">
+        <Presentation>getMessage</Presentation>
+      </IdReference>
+    </Item>
+    <Item>
+      <Java>());
+}
+return outMessage;</Java>
+    </Item>
+  </com:JavaSrc>
+  <com:MethodId>mthDN3QRBP5SJE6VFPW4FOZQUYAWU</com:MethodId>
+  <com:MethodProfile MethodName="initOutMessage">
+    <xsc:Parameters>
+      <xsc:Parameter Name="address" Id="mprU7XY2JNZAVCTHC4Z6QCDDOLIXA" Variable="false">
+        <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="21"/>
+        <xsc:Description xsi:nil="true"/>
+      </xsc:Parameter>
+      <xsc:Parameter Name="EntityIdStr" Id="mprJBE25NHHI5GY7GTGLHINS2WRQE" Variable="false">
+        <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="21"/>
+        <xsc:Description xsi:nil="true"/>
+      </xsc:Parameter>
+      <xsc:Parameter Name="sourcePidStr" Id="mprFL6N5IHSKRDYJMAC4I5NOLZKMU" Variable="false">
+        <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="21"/>
+        <xsc:Description xsi:nil="true"/>
+      </xsc:Parameter>
+      <xsc:Parameter Name="channelId" Id="mpr272JURCNWJHNPH6627DODPMNOY" Variable="false">
+        <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="2"/>
+        <xsc:Description xsi:nil="true"/>
+      </xsc:Parameter>
+      <xsc:Parameter Name="channelKind" Id="mprIO73FI46GRCV5EITZDJEONFGYQ" Variable="false">
+        <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="21" Path="acsZ5EEISSCVXOBDCLUAALOMT5GDM"/>
+        <xsc:Description xsi:nil="true"/>
+      </xsc:Parameter>
+      <xsc:Parameter Name="body" Id="mprECYW7UK66ZAHLNH6XVAZ2V7OJI" Variable="false">
+        <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="21"/>
+        <xsc:Description xsi:nil="true"/>
+      </xsc:Parameter>
+      <xsc:Parameter Name="subject" Id="mprFDPG5YGTEFFHJE2RH752H3C6GQ" Variable="false">
+        <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="21"/>
+        <xsc:Description xsi:nil="true"/>
+      </xsc:Parameter>
+      <xsc:Parameter Name="tranId" Id="mprTA3AMJMNYFFEDGHAMTKJBWJUGQ" Variable="false">
+        <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="2"/>
+        <xsc:Description xsi:nil="true"/>
+      </xsc:Parameter>
+      <xsc:Parameter Name="batchId" Id="mprWDUWHARUVFBHVCXQFNODX4UCEQ" Variable="false">
+        <Type xmlns="http://schemas.radixware.org/xscml.xsd" xmlns:ads="http://schemas.radixware.org/adsdef.xsd" TypeId="2"/>
+        <xsc:Description xsi:nil="true"/>
+      </xsc:Parameter>
+    </xsc:Parameters>
+    <xsc:ReturnType Dimension="0" TypeId="411" IsArgumentType="false" Path="aecGBOAYN4PUTOBDANVABIFNQAABA">
+      <xsc:Description xsi:nil="true"/>
+    </xsc:ReturnType>
+    <xsc:ThrownExceptions/>
+  </com:MethodProfile>
+</com1:ObjectXml>
+          <com1:ObjectPreview>
+/*Tx::User Definitions::-User Func*/
+
+package com.tranzaxis.ads.User Definitions.server;
+@org.radixware.kernel.common.lang.MetaInfo(name="Tx::User Definitions::")
+public final class UDF_METHOD_ID{
+
+	@SuppressWarnings("unused")
+	@org.radixware.kernel.common.lang.ThreadSafe
+	private static org.radixware.kernel.server.types.Entity ____________________$ufOwwer$;
+	@org.radixware.kernel.common.lang.ReflectiveCallable
+	public static org.radixware.ads.PersoComm.server.OutMessage initOutMessage (Str address, Str EntityIdStr, Str sourcePidStr, Int channelId, org.radixware.ads.PersoComm.common.ChannelKind channelKind, Str body, Str subject, Int tranId, Int batchId) {
+		final PersoComm::OutMessage outMessage = new PersoComm::OutMessage();
+		try {
+		    outMessage.dueTime = Radix::Arte::Arte.getCurrentTime();
+		    outMessage.address = address;
+		    outMessage.histMode = Radix::PersoComm::HistMode:Audit;
+		    outMessage.sourceEntityGuid = EntityIdStr;
+		    outMessage.channelId = channelId;
+
+		    outMessage.sourcePid = sourcePidStr;
+		    outMessage.channelKind = Radix::PersoComm::ChannelKind:Email;
+		    outMessage.body = body;
+		    outMessage.subject = subject;
+		    outMessage.tranId = tranId;
+		    outMessage.batchId = batchId;
+		    outMessage.init();
+		    outMessage.create();
+		} catch (Radix::Exceptions::Exception ex) {
+		    outMessage.discard();
+		    throw new AppError("Error when trying to create out message.... Message: " + ex.getMessage());
+		}
+		return outMessage;
+	}
+
+}
+</com1:ObjectPreview>
+        </com1:ChangeLogItem>
+      </com:ChangeLog>
+    </UserFunc>
+  </Function>
+</LibUserFuncGroup>
