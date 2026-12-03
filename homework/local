@@ -1,0 +1,42 @@
+
+
+
+if (batch.state == BatchState:Processed) {
+    final java.util.StringJoiner sj = new java.util.StringJoiner("\n");
+    try (JobsOfBatchCursor jobs = JobsOfBatchCursor.open(batch.id, null)) {
+        while (jobs.next()) {
+            sj.add(jobs.job.rid);
+        }
+    }
+
+    final java.util.Map<String, String> params = Batch.ObjectHandling.parseParams(batch.paramsDocument != null
+            && batch.paramsDocument.getParams() != null
+                    ? batch.paramsDocument.ensureParams()
+                            .getObjHandling()
+                    : null);
+    try {
+
+        final OutMessage outMessage = initOutMessage(params.get("address"),
+                batch.getEntityId().toString(),
+                batch.getPid().toString(),
+                (StringUtils.isBlank(params.get("channelId"))
+                        ? null
+                        : Int.valueOf(params.get("channelId"))),
+                ChannelKind:Mail,
+                params.get("body"),
+                params.get("subject"),
+                null,
+                batch.id);
+        if (outMessage != null) {
+            initAttachment(outMessage.id,
+                    params.get("filename"),
+                    sj.toString(),
+                    1,
+                    MimeType:CSV);
+        }
+    } catch (AppError ex) {
+        Arte.commit();
+        batch.abort();
+        throw new AppError("Error when trying to send message to mail. Message: " + ex.getMessage());
+    }
+}
